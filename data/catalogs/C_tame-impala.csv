@@ -1,0 +1,59 @@
+row_id,release_title,release_type,upc,release_date,label,track_number,track_title,primary_artist,featured_artists,isrc,duration,writers,writer_splits,producers,master_splits,is_cover
+C-0001,Innerspeaker,Album,879198005728,2010,Tame Impala,1,It Is Not Meant to Be,Tame Impala,,AUUM71000131,5:22,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0002,Innerspeaker,Album,879198005728,2010,Tame Impala,2,Desire Be Desire Go,Tame Impala,,AUUM71000132,4:26,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0003,Innerspeaker,Album,879198005728,2010,Tame Impala,3,Alter Ego,Tame Impala,,AUUM71000133,4:48,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0004,Innerspeaker,Album,879198005728,2010,Tame Impala,4,Lucidity,Tame Impala,,AUUM71000134,4:32,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0005,Innerspeaker,Album,879198005728,2010,Tame Impala,5,Why Won’t You Make Up Your Mind?,Tame Impala,,AUUM71000135,3:19,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0006,Innerspeaker,Album,879198005728,2010,Tame Impala,6,Solitude Is Bliss,Tame Impala,,AUUM71000136,3:56,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0007,Innerspeaker,Album,879198005728,2010,Tame Impala,7,Jeremy’s Storm,Tame Impala,,AUUM71000138,5:28,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0008,Innerspeaker,Album,879198005728,2010,Tame Impala,8,Expectation,Tame Impala,,AUUM71000139,6:03,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 95%,N
+C-0009,Innerspeaker,Album,879198005728,2010,Tame Impala,9,The Bold Arrow of Time,Tame Impala,,AUUM71000140,4:25,Kevin Parker; Jay Watson,Kevin Parker 50%; Jay Watson 50%,Kevin Parker,Tame Impala 100%,N
+C-0010,Innerspeaker,Album,879198005728,2010,Tame Impala,10,"Runway, Houses, City, Clouds",Tame Impala,,AUUM71000141,7:15,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0011,Innerspeaker,Album,879198005728,2010,Tame Impala,11,I Don’t Really Mind,Tame Impala,,AUUM71000142,3:48,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0012,Lonerism,Album,602537065202,2012-10-05,Tame Impala,1,Be Above It,Tame Impala,,AUUM71200487,3:21,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0013,Lonerism,Album,602537065202,2012-10-05,Tame Impala,2,Endors Toi,Tame Impala,,AUUM71200488,3:06,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0014,Lonerism,Album,602537065202,2012-10-05,Tame Impala,3,Apocalypse Dreams,Tame Impala,,AUUM71200489,5:56,Kevin Parker; Jay Watson,Kevin Parker 50%; Jay Watson 50%,Kevin Parker,Tame Impala 100%,N
+C-0015,Lonerism,Album,602537065202,2012-10-05,Tame Impala,4,Mind Mischief,Tame Impala,,AUUM71200490,4:31,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0016,Lonerism,Album,602537065202,2012-10-05,Tame Impala,5,Music to Walk Home By,Tame Impala,,AUUM71200491,5:12,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0017,Lonerism,Album,602537065202,2012-10-05,Tame Impala,6,Why Won’t They Talk to Me?,Tame Impala,,AUUM71200492,4:46,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0018,Lonerism,Album,602537065202,2012-10-05,Tame Impala,7,Feels Like We Only Go Backwards,Tame Impala,,AUUM71200493,3:13,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0019,Lonerism,Album,602537065202,2012-10-05,Tame Impala,8,Keep On Lying,Tame Impala,,AUUM71200494,5:54,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0020,Lonerism,Album,602537065202,2012-10-05,Tame Impala,9,Elephant,Tame Impala,,AUUM71200495,3:31,Kevin Parker; Jay Watson,Kevin Parker 50%; Jay Watson 50%,Kevin Parker,Tame Impala 100%,N
+C-0021,Lonerism,Album,602537065202,2012-10-05,Tame Impala,10,She Just Won’t Believe Me,Tame Impala,,AUUM71200496,0:57,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0022,Lonerism,Album,602537065202,2012-10-05,Tame Impala,11,Nothing That Has Happened So Far Has Been Anything We Could Control,Tame Impala,,AUUM71200497,6:01,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0023,Lonerism,Album,602537065202,2012-10-05,Tame Impala,12,Sun’s Coming Up,Tame Impala,,AUUM71200498,5:20,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0024,Currents,Album,602547782472,2015,Tame Impala,1,Let It Happen,Tame Impala,,AUUM71500292,7:47,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0025,Currents,Album,602547782472,2015,Tame Impala,2,Nangs,Tame Impala,,AUUM71500293,1:47,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0026,Currents,Album,602547782472,2015,Tame Impala,3,The Moment,Tame Impala,,AUUM71500304,4:15,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0027,Currents,Album,602547782472,2015,Tame Impala,4,Yes I’m Changing,Tame Impala,,AUUM71500295,4:30,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0028,Currents,Album,602547782472,2015,Tame Impala,5,Eventually,Tame Impala,,AUUM71500296,5:19,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0029,Currents,Album,602547782472,2015,Tame Impala,6,Gossip,Tame Impala,,,0:55,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0030,Currents,Album,602547782472,2015,Tame Impala,7,The Less I Know the Better,Tame Impala,,AUUM71500303,3:36,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0031,Currents,Album,602547782472,2015,Tame Impala,8,Past Life,Tame Impala,,AUUM71500294,3:47,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0032,Currents,Album,602547782472,2015,Tame Impala,9,Disciples,Tame Impala,,AUUM71500297,1:48,K. Parker,K. Parker 100%,K. Parker,Tame Impala 100%,N
+C-0033,Currents,Album,602547782472,2015,Tame Impala,10,Cause I’m a Man,Tame Impala,,AUUM71500298,4:01,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0034,Currents,Album,602547782472,2015,Tame Impala,11,Reality in Motion,Tame Impala,,AUUM71500300,4:12,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0035,Currents,Album,602547782472,2015,Tame Impala,12,Love/Paranoia,Tame Impala,,AUUM71500301,3:06,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0036,Currents,Album,602547782472,2015,Tame Impala,13,"New Person, Same Old Mistakes",Tame Impala,,AUUM71500302,6:02,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0037,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,1,One More Year,Tame Impala,,AUUM71900926,5:22,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0038,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,2,Instant Destiny,Tame Impala,,AUUM71900927,3:14,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0039,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,3,Borderline,Tame Impala,,AUUM71900956,3:58,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0040,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,4,Posthumous Forgiveness,Tame Impala,,AUUM71900928,6:06,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0041,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,5,Breathe Deeper,Tame Impala,,AUUM71900929,6:13,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0042,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,6,Tomorrow’s Dust,Tame Impala,,AUUM71900930,5:27,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0043,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,7,On Track,Tame Impala,,AUUM71900931,5:02,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0044,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,8,Lost in Yesterday,Tame Impala,,AUUM71900932,4:10,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0045,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,9,Is It True,Taame Impala,,AUUM71900933,3:58,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0046,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,10,It Might Be Time,Tame Impala,,AUUM71900301,4:33,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0047,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,11,Glimmer,Tame Impala,,AUUM71200496,2:09,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0048,The Slow Rush,Album,602508415968,2020-02-14,Tame Impala,12,One More Hour,Tame Impala,,AUUM71900935,7:13,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0049,Deadbeat,Album,196873555331,2025-10-17,Tame Impala,3,Dracula,Tame Impala,,us-qx9-25-04223,3:25,Sarah Aarons; Kevin Parker,Sarah Aarons 70%; Kevin Parker 30%,Loren Humphrey,Tame Impala 100%,N
+C-0050,Deadbeat,Album,196873555331,2025-10-17,Tame Impala,4,Loser,Tame Impala,,USQX92504224,3:43,Kevin Parker,Kevin Parker 100%,Loren Humphrey,Tame Impala 100%,N
+C-0051,Deadbeat,Album,196873555331,2025-10-17,Tame Impala,8,Obsolete,Tame Impala,,USQX92504228,4:23,Kevin Parker,Kevin Parker 100%,Loren Humphrey,Tame Impala 100%,N
+C-0052,Deadbeat,Album,196873555331,2025-10-17,Tame Impala,12,End of Summer,Tame Impala,,USQX92502794,7:13,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0053,Why Won’t You Make Up Your Mind?,Single,602527641355,2011-03,Tame Impala,1,Why Won’t You Make Up Your Mind? (Erol Alkan rework),Tame Impala,,AUUM71100024,8:14,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0054,Let It Happen,Single,602547287328,2015-03-11,Tame Impala,1,Let It Happen,Tame Impala,,AUUM71500292,7:47,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0055,Disciples,Single,602547371522,2015-05-01,Tame Impala,1,Disciples,Tame Impala,,AUUM71500297,1:48,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0056,Eventually,Single,602547371539,2015-05-08,Tame Impala,1,Eventually,Tame Impala,,AUUM71500296,5:19,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0057,It Might Be Time,Single,602508363399,2019-10-28,Tame Impala,1,It Might Be Time,Tame Impala,,AUUM71900301,4:33,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N
+C-0058,Posthumous Forgiveness,Single,602508504808,2019-12-03,Tame Impala,1,Posthumous Forgiveness,Tame Impala,,AUUM71900928,6:06,Kevin Parker,Kevin Parker 100%,Kevin Parker,Tame Impala 100%,N

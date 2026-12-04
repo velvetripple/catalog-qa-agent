@@ -1,0 +1,122 @@
+{
+  "note": "Partner names are fictional. Every track is a real recording from MusicBrainz (CC0 open data). Splits, streams and every planted error are synthetic, so nothing here says anything about the real artists' metadata.",
+  "partners": [
+    {
+      "id": "A",
+      "name": "Saguaro Static Records",
+      "kind": "Indie label",
+      "label": "Saguaro Static Records",
+      "target_tracks": 150,
+      "max_albums_per_artist": 3,
+      "max_singles_per_artist": 2,
+      "master_split": {
+        "owner": 80,
+        "artist": 20
+      },
+      "artists": [
+        {
+          "name": "MGMT",
+          "mbid": "c485632c-b784-4ee9-8ea1-c5fb365681fc"
+        },
+        {
+          "name": "Unknown Mortal Orchestra",
+          "mbid": "e2305342-0bde-4a2c-aed0-4b88694834de"
+        },
+        {
+          "name": "Khruangbin",
+          "mbid": "aea4c9b9-9f8d-49dc-b2ca-57d6f26e8634"
+        },
+        {
+          "name": "Mac DeMarco",
+          "mbid": "f2492c31-54a8-4347-a1fc-f81f72873bbf"
+        },
+        {
+          "name": "Melody's Echo Chamber",
+          "mbid": "a1bcf3fd-dcf9-4437-b4f4-d8a6ab837396"
+        },
+        {
+          "name": "Glass Animals",
+          "mbid": "20395131-fbde-43ce-b141-b700cfdae99c"
+        },
+        {
+          "name": "Beach House",
+          "mbid": "d5cc67b8-1cc4-453b-96e8-44487acdebea"
+        },
+        {
+          "name": "Toro y Moi",
+          "mbid": "3a6d6481-142d-423f-91d4-55bbfff318ed"
+        },
+        {
+          "name": "Foster the People",
+          "mbid": "e0e1a584-dd0a-4bd1-88d1-c4c62895039d"
+        }
+      ]
+    },
+    {
+      "id": "B",
+      "name": "Night Drive Collective",
+      "kind": "Producer collective",
+      "label": "Night Drive Collective",
+      "target_tracks": 150,
+      "max_albums_per_artist": 3,
+      "max_singles_per_artist": 2,
+      "master_split": {
+        "owner": 50,
+        "artist": 50
+      },
+      "artists": [
+        {
+          "name": "Daft Punk",
+          "mbid": "056e4f3e-d505-4dad-8ec1-d04f521cbb56"
+        },
+        {
+          "name": "Justice",
+          "mbid": "860b2707-6153-4e3a-aa57-74d2b42c55b5"
+        },
+        {
+          "name": "Air",
+          "mbid": "cb67438a-7f50-4f2b-a6f1-2bb2729fd538"
+        },
+        {
+          "name": "Kavinsky",
+          "mbid": "eb6de5f6-98f8-4b5a-bfdc-f87fa4936baa"
+        },
+        {
+          "name": "Phoenix",
+          "mbid": "8d455809-96b3-4bb6-8829-ea4beb580d35"
+        },
+        {
+          "name": "M83",
+          "mbid": "6d7b7cd4-254b-4c25-83f6-dd20f98ceacd"
+        },
+        {
+          "name": "Madeon",
+          "mbid": "fa1de503-aba7-41fa-a1ed-371b3e87a717"
+        },
+        {
+          "name": "Gesaffelstein",
+          "mbid": "cc3e537d-ff34-423f-8cd6-635a80f4dba7"
+        }
+      ]
+    },
+    {
+      "id": "C",
+      "name": "Tame Impala",
+      "kind": "Solo artist (self-release account, simulated)",
+      "label": "Tame Impala",
+      "target_tracks": 70,
+      "max_albums_per_artist": 5,
+      "max_singles_per_artist": 6,
+      "master_split": {
+        "owner": 0,
+        "artist": 100
+      },
+      "artists": [
+        {
+          "name": "Tame Impala",
+          "mbid": "63aa26c3-d59b-4da4-84ac-716b54f1ef4d"
+        }
+      ]
+    }
+  ]
+}
